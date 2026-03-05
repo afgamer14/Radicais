@@ -1,0 +1,147 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f4f6f8;
+color:#333;
+}
+
+/* CONTAINER */
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* MENU FIXO */
+.main-header{
+position:fixed;
+top:0;
+width:100%;
+background: linear-gradient(90deg, #0f4c81, #1f6fb2);
+padding:15px 0;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.logo{
+color:white;
+font-size:24px;
+font-weight:bold;
+}
+
+/* NAV */
+.nav-list{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+.nav-list a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.nav-list a:hover{
+color:#dcefff;
+}
+
+/* SEÇÕES */
+.section{
+min-height:100vh;
+padding:120px 20px;
+}
+
+/* ORGANIZAÇÃO EM DUAS COLUNAS */
+.two-columns{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+align-items:flex-start;
+}
+
+.col-left{
+flex:1;
+min-width:200px;
+text-align:right;
+padding-right:20px;
+font-size:1.2em;
+}
+
+.col-right{
+flex:2;
+min-width:250px;
+text-align:left;
+line-height:1.6;
+}
+
+/* CORES DAS SEÇÕES */
+#home{
+background: linear-gradient(135deg,#1f6fb2,#0f4c81);
+color:white;
+}
+
+#concepts{
+background:white;
+}
+
+#tips{
+background:#eef2f6;
+}
+
+#importance{
+background:white;
+}
+
+#history{
+background:#eef2f6;
+}
+
+/* FOOTER */
+.main-footer{
+background:#1f2933;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+.container{
+flex-direction:column;
+}
+
+.nav-list{
+flex-direction:column;
+margin-top:10px;
+}
+
+.two-columns{
+flex-direction:column;
+}
+
+.col-left{
+text-align:left;
+padding-right:0;
+margin-bottom:20px;
+}
+
+.col-right{
+text-align:left;
+}
+}
